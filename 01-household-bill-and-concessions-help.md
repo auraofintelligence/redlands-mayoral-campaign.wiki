@@ -33,7 +33,7 @@ Any council selection of the bill-check software or adviser needs independent ha
 ## Project sources
 
 - [Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/)
-- [Australian Legal Engine (project source on GitHub)](https://github.com/auraofintelligence/australian-legal-engine)
+- [Australian Legal Engine: Read the engine guide](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/)
 
 ## Official references
 

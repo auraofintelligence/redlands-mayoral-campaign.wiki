@@ -32,7 +32,7 @@ Independently assess any council licence or contract involving Luke’s legal-en
 
 ## Project sources
 
-- [Australian Legal Engine (project source on GitHub)](https://github.com/auraofintelligence/australian-legal-engine)
+- [Australian Legal Engine: Read the engine guide](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/)
 - [Australian Law: Luke's Relevance](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/)
 - [Legal Memory Workbench](https://auraofintelligence.github.io/legal-memory-workbench/)
 

@@ -32,7 +32,7 @@ Separate a general information service from any council transaction with Luke’
 
 ## Project sources
 
-- [Australian Legal Engine (project source on GitHub)](https://github.com/auraofintelligence/australian-legal-engine)
+- [Australian Legal Engine: Read the engine guide](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/)
 - [Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/)
 
 ## Official references

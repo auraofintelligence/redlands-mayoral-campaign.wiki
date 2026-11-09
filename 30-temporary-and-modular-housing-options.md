@@ -32,7 +32,7 @@ A particular planning, land-access, housing-supply or servicing decision needs i
 
 ## Project sources
 
-- [Australian Legal Engine (project source on GitHub)](https://github.com/auraofintelligence/australian-legal-engine)
+- [Australian Legal Engine: Read the engine guide](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/)
 - [Civilisation of Sand](https://auraofintelligence.github.io/civilisation-of-sand/)
 
 ## Official references
