@@ -10,6 +10,18 @@ Build a shared Redlands direction for locally governed intelligence, productive 
 
 Develop the Redlands sovereign-capacity agenda with councillors, neighbouring councils, state/federal government, businesses, educators and community organisations. Define shared public purposes, how the independent projects connect, the responsibilities of each participant and the agreements or investments sought.
 
+## Strategic purpose
+
+Treat the 2027/2028 superintelligence horizon as a reason to build local capability with urgency. The Sovereign Capacity Lab and the 7 November manuscript connect intelligence to industrial buildout and Australian participation. The Redlands response is practical capability, local authority and diverse partnerships that reduce dependence on US- or China-centred systems. The different projects remain independently governed.
+
+## First-principles foundation
+
+Start from the useful work people need, then trace the equipment, people, energy and materials required to deliver it. Keep physical production, working equipment, available infrastructure, finance, ownership and public outcomes as separate accounts.
+
+## Local uses
+
+Shared capacity can support household bill and legal tools, personal Aura and Verse Box, tourism, C-hour activity, the civic workforce, food growing, care, public simulations, repair, infrastructure and disaster resilience.
+
 ## Decision route
 
 Council, regional, national and business partnership

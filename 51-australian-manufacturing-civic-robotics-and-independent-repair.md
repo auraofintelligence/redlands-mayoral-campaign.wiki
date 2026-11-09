@@ -10,6 +10,10 @@ Connect Redlands public-service and business needs with Australian design, manuf
 
 Develop a Redlands demand and industry-partnership brief for useful equipment in water/stormwater, inspections, solar and land care, food growing, public-space maintenance, materials handling and emergency logistics. Connect willing businesses, workshops, manufacturers, training providers and regional partners to design, supply, adapt, repair and service the appropriate tools. Pursue participation in exports of machines, components, repair modules and service knowledge on terms that preserve the buyer’s authority.
 
+## First-principles foundation
+
+Distinguish annual manufacture from the working fleet after retirements, and production ceilings from demand. Plan components, factories, commissioning, skills, qualified buyers and local service support together. Keep capital costs, production working capital, sales and profit distinct. Preserve documented interfaces, repair access, owner-held control, software continuity and safe isolation/disconnection.
+
 ## Decision route
 
 Council, regional, national and business partnership

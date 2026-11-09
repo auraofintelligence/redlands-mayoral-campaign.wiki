@@ -10,6 +10,10 @@ Bring healthy-ageing, reablement and longevity questions into a Redlands network
 
 Develop a shared research agenda around daily function, cognition, quality of life and longevity. Examine HBOT and other therapies on their own terms and in proposed combinations with personal Aura, meaningful activity and participant context.
 
+## Health and research connection
+
+HBOT has established clinical uses, including selected wounds and radiation-related injury. Increased oxygen dissolved in plasma provides a physiological basis for investigating further applications. The wider Genesis and longevity research questions include how HBOT, personal Aura, reflection, meaningful activity, expectation and other therapies contribute separately or together. Compare outcomes over time and across appropriate study groups, retaining the distinction between established indications, mechanisms and outcomes being investigated.
+
 ## Decision route
 
 Healthy ageing, HBOT and longevity research

@@ -10,6 +10,10 @@ Put your P4A principles into practice through the higher personal standard of ra
 
 Set out the higher personal standard you choose for yourself in office and how your voluntary Genesis experience can inform reflection, corrections, chosen disclosure and conduct. Use your P4A principles and creative work to explain that example in your own terms.
 
+## Personal leadership example
+
+You would undertake Genesis voluntarily as a sitting council member, building on the self-examination you have already done. The aim is to demonstrate honesty through your own practice, chosen disclosure, corrections and conduct. You set a higher standard for yourself than you would expect of others; participation remains a personal choice.
+
 ## Decision route
 
 Voluntary P4A leadership practice and radical honesty

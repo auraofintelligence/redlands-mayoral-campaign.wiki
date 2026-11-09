@@ -10,6 +10,10 @@ Coordinate physical capacity and circular resource requirements across Redlands 
 
 Use the first-principles ledger to connect workloads and service needs with equipment, electricity, cooling, water, networks, materials, parts, replacement and recovery. Work with service owners and suppliers to identify quantities, delivery stages, responsible parties and opportunities for additional capacity and reuse.
 
+## First-principles foundation
+
+Trace finished equipment into net factory feed, manufacturing yield, recycled and primary supply, then ore grade and recovery. Distinguish power rating, annual energy and dependable timed delivery, with storage duration/losses, network connections and actual commissioning recorded separately. Preserve electricity needed for clean-energy transition and essential development; show additional demand explicitly. Count full operating life, repair and recovery rather than purchase mass alone.
+
 ## Decision route
 
 Council, regional, national and business partnership

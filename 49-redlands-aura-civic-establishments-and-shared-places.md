@@ -10,6 +10,14 @@ Develop Redlands shared civic places where independent learning, cultural, enter
 
 Adapt the civic-establishment architecture to willing mainland and island hosts. Develop location-specific arrangements for rooms, activities, public access, tools, connectivity, support, opening hours, host responsibilities and operating costs, with connections to computing or node services where chosen.
 
+## First-principles foundation
+
+A civic establishment joins a real place, people, activities and operating support. Space, staff/support hours, equipment, maintenance, access and costs need their own accounts. Several programmes can share facilities while retaining their own participation choices and governance.
+
+## Local uses
+
+Teacher development, creative work, women-led enterprise, Try Everything activities, community assistance, Verse Box access and resilience information can each use the rooms, equipment or support relevant to their purpose.
+
 ## Decision route
 
 Council, regional, national and business partnership

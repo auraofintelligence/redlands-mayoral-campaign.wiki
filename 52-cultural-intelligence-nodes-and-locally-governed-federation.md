@@ -10,6 +10,10 @@ Establish locally governed cultural intelligence operations and voluntary exchan
 
 Develop node operating arrangements around local workloads, personal/community memory, cultural custody, permissions, model/tool services, paid technical operation, teaching and maintenance. Connect the compute, power/cooling and network provision in 39 with any chosen host arrangements in 49. Agree selected exchanges among nodes while participants retain their keys, identities and decisions.
 
+## First-principles foundation
+
+Match compute, storage, power, cooling, networks, security, skilled operation and continuity to the work the node serves. Personal Aura, cultural knowledge, creative media, public simulations, robotics and research have different permissions and workloads. Local authority and voluntary federation are design requirements; paid technical work and C-hour recognition retain separate accounts.
+
 ## Decision route
 
 Council, regional, national and business partnership
